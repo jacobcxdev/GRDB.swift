@@ -1,4 +1,4 @@
-#if !os(Linux)
+#if !os(Linux) && !os(Android)
 // Import C SQLite functions
 #if GRDBCIPHER // CocoaPods (SQLCipher subspec)
 import SQLCipher
